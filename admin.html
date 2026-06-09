@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Редактор · Карен Абасов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="loginScreen" class="login">
+    <div class="login__card">
+      <div class="login__brand">
+        <span class="login__badge">1С</span>
+        <h1>Редактор сайта</h1>
+        <p>Пишите текст в блоках — как в заметках</p>
+      </div>
+      <form id="loginForm" class="login__form">
+        <label class="field">
+          <span class="field__label">PIN-код</span>
+          <input type="password" id="loginPin" class="field__input" placeholder="••••••••" autocomplete="current-password" required>
+        </label>
+        <button type="submit" class="btn btn--primary btn--block">Войти</button>
+        <p class="login__hint">PIN: <code>admin2026</code></p>
+      </form>
+      <a href="index.html" class="login__back">← На сайт</a>
+    </div>
+  </div>
+
+  <div id="adminApp" class="admin hidden">
+    <aside class="admin__sidebar">
+      <div class="admin__brand">
+        <span class="admin__badge">1С</span>
+        <div>
+          <strong>Редактор</strong>
+          <span>текстовые блоки</span>
+        </div>
+      </div>
+      <nav class="admin__nav">
+        <button type="button" class="admin__nav-btn active" data-panel="main">Основное</button>
+        <button type="button" class="admin__nav-btn" data-panel="cases">Кейсы</button>
+        <button type="button" class="admin__nav-btn" data-panel="services">Услуги</button>
+        <button type="button" class="admin__nav-btn" data-panel="stack">Стек</button>
+        <button type="button" class="admin__nav-btn" data-panel="contacts">Контакты</button>
+      </nav>
+      <div class="admin__sidebar-foot">
+        <a href="index.html" target="_blank" class="btn btn--ghost btn--sm btn--block">Посмотреть сайт ↗</a>
+        <button type="button" id="btnLogout" class="btn btn--ghost btn--sm btn--block">Выйти</button>
+      </div>
+    </aside>
+
+    <main class="admin__main">
+      <header class="admin__header">
+        <div class="admin__inner admin__inner--header">
+          <div>
+            <h2 id="panelTitle">Основное</h2>
+            <p class="admin__header-sub">Напишите текст → нажмите «Сохранить» → обновите сайт</p>
+          </div>
+          <div class="admin__actions">
+            <button type="button" id="btnReset" class="btn btn--ghost btn--sm">Сбросить</button>
+            <button type="button" id="btnSave" class="btn btn--primary">Сохранить</button>
+          </div>
+        </div>
+      </header>
+
+      <form id="editorForm" class="admin__panels" autocomplete="off">
+        <section class="panel active" data-panel="main">
+          <div class="editor-block">
+            <h3 class="editor-block__title">Имя и роль</h3>
+            <div class="editor-row editor-row--3">
+              <label class="field"><span class="field__label">Имя</span><input class="field__input" id="profileFirst"></label>
+              <label class="field"><span class="field__label">Фамилия</span><input class="field__input" id="profileLast"></label>
+              <label class="field"><span class="field__label">Роль</span><input class="field__input" id="profileRole"></label>
+            </div>
+          </div>
+
+          <div class="editor-block">
+            <h3 class="editor-block__title">Главный экран (Hero)</h3>
+            <label class="field"><span class="field__label">Короткая строка сверху</span><input class="field__input" id="heroMeta"></label>
+            <label class="field"><span class="field__label">Бейдж</span><input class="field__input" id="heroBadge"></label>
+            <label class="field"><span class="field__label">Подзаголовок под именем</span><input class="field__input" id="heroRole"></label>
+            <label class="field"><span class="field__label">Описание</span><textarea class="field__textarea field__textarea--lg" id="heroSubtitle" rows="3"></textarea></label>
+            <label class="field"><span class="field__label">Примечание (про ответ в Telegram)</span><textarea class="field__textarea" id="heroNote" rows="2"></textarea></label>
+            <label class="field">
+              <span class="field__label">Бегущая строка технологий</span>
+              <textarea class="field__textarea" id="heroMarquee" rows="4" placeholder="Каждая технология — с новой строки"></textarea>
+            </label>
+            <label class="field">
+              <span class="field__label">Цифры в Hero (число — подпись, каждая с новой строки)</span>
+              <textarea class="field__textarea" id="heroStats" rows="2" placeholder="5+ — лет опыта&#10;10+ — проектов"></textarea>
+            </label>
+          </div>
+
+          <div class="editor-block">
+            <h3 class="editor-block__title">Обо мне</h3>
+            <label class="field"><span class="field__label">Заголовок</span><input class="field__input" id="aboutTitle"></label>
+            <label class="field"><span class="field__label">Текст</span><textarea class="field__textarea field__textarea--lg" id="aboutText" rows="5"></textarea></label>
+            <label class="field"><span class="field__label">Выделенная фраза внизу блока</span><textarea class="field__textarea" id="aboutAccent" rows="3"></textarea></label>
+            <label class="field">
+              <span class="field__label">Полоска с цифрами под «Обо мне»</span>
+              <textarea class="field__textarea" id="statsBar" rows="4" placeholder="5+ — лет опыта&#10;&gt;10 — проектов"></textarea>
+            </label>
+          </div>
+
+          <div class="editor-block">
+            <h3 class="editor-block__title">Условия и футер</h3>
+            <label class="field"><span class="field__label">Заголовок «Условия сотрудничества»</span><input class="field__input" id="pricingTitle"></label>
+            <label class="field"><span class="field__label">Текст условий</span><textarea class="field__textarea" id="pricingText" rows="4" placeholder="Абзацы через пустую строку"></textarea></label>
+            <label class="field"><span class="field__label">Описание в подвале</span><textarea class="field__textarea" id="footerDesc" rows="2"></textarea></label>
+            <label class="field"><span class="field__label">Копирайт</span><input class="field__input" id="footerCopyright"></label>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="cases">
+          <p class="editor-hint">Каждый кейс — отдельная карточка на лендинге. Можно добавить сколько угодно.</p>
+          <div id="casesList"></div>
+          <button type="button" class="btn btn--primary btn--sm" id="btnAddCase">+ Добавить кейс</button>
+        </section>
+
+        <section class="panel" data-panel="services">
+          <p class="editor-hint">Каждая услуга начинается с <code>###</code> и заголовка. Ниже — описание.</p>
+          <label class="field">
+            <span class="field__label">Заголовок секции на сайте</span>
+            <input class="field__input" id="servicesTitle" placeholder="Профессиональные услуги">
+          </label>
+          <label class="field">
+            <span class="field__label">Все услуги</span>
+            <textarea class="field__textarea field__textarea--xl" id="servicesEditor" rows="24" spellcheck="true"></textarea>
+          </label>
+          <details class="editor-help">
+            <summary>Пример</summary>
+            <pre>### Архитектурное проектирование
+Развертывание и настройка систем с нуля...
+
+### Бесшовная интеграция
+Связывание 1С с внешними сервисами...</pre>
+          </details>
+        </section>
+
+        <section class="panel" data-panel="stack">
+          <p class="editor-hint">Группа = название строкой. Следующая строка — теги через запятую. Пустая строка между группами. Для бейджа 1С добавьте <code>[1С]</code> в конец названия.</p>
+          <label class="field">
+            <span class="field__label">Заголовок секции</span>
+            <input class="field__input" id="stackTitle">
+          </label>
+          <label class="field">
+            <span class="field__label">Группы и технологии</span>
+            <textarea class="field__textarea field__textarea--lg" id="stackEditor" rows="14"></textarea>
+          </label>
+        </section>
+
+        <section class="panel" data-panel="contacts">
+          <div class="editor-block">
+            <h3 class="editor-block__title">Как с вами связаться</h3>
+            <div class="editor-row editor-row--2">
+              <label class="field"><span class="field__label">Telegram (без @)</span><input class="field__input" id="contactTg"></label>
+              <label class="field"><span class="field__label">Email</span><input class="field__input" id="contactEmail"></label>
+              <label class="field"><span class="field__label">Телефон</span><input class="field__input" id="contactPhone" placeholder="+7 988 640-64-51"></label>
+              <label class="field"><span class="field__label">Ссылка на портфолио 1С</span><input class="field__input" id="contactPortfolio"></label>
+            </div>
+          </div>
+          <div class="editor-block">
+            <h3 class="editor-block__title">Блок «Связаться»</h3>
+            <label class="field"><span class="field__label">Заголовок</span><input class="field__input" id="contactTitle"></label>
+            <label class="field"><span class="field__label">Текст</span><textarea class="field__textarea" id="contactDesc" rows="3"></textarea></label>
+          </div>
+        </section>
+      </form>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/content-default.js"></script>
+  <script src="js/content.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

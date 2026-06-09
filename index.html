@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Карен Абасов — Архитектор решений 1С. Проектирование и внедрение цифровых экосистем для образования.">
+  <title>Карен Абасов | Архитектор решений 1С</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="fx-noise" aria-hidden="true"></div>
+  <div class="fx-cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__monogram">КА</span>
+        <span class="logo__text">
+          <span class="logo__name" id="logoName">Карен Абасов</span>
+          <span class="logo__role" id="logoRole">Архитектор решений 1С</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav__link" data-section="about">Обо мне</a>
+        <a href="#services" class="nav__link" data-section="services">Услуги</a>
+        <a href="#case" class="nav__link" data-section="case">Кейс</a>
+        <a href="#stack" class="nav__link" data-section="stack">Стек</a>
+        <a href="#contact" class="nav__link" data-section="contact">Контакты</a>
+        <a href="#contact" class="btn btn--primary btn--full nav__cta-mobile">Связаться</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--primary btn--sm header__cta" id="headerCta">Связаться</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__meta fx-hero-in" id="heroMeta" style="--d:0.1s">1С Архитектор · 2026</p>
+          <div class="hero__badge fx-hero-in" style="--d:0.2s">
+            <span class="badge-1c">1С</span>
+            <span id="heroBadgeText">Архитектор решений</span>
+          </div>
+          <h1 class="hero__title fx-hero-in" style="--d:0.35s">
+            <span class="hero__title-line" id="profileName">Карен</span><span class="hero__title-line hero__title-line--accent" id="profileLastName">Абасов</span>
+          </h1>
+          <p class="hero__role fx-hero-in" id="heroRole" style="--d:0.5s">Архитектор решений 1С · Цифровые экосистемы для образования</p>
+          <p class="hero__subtitle fx-hero-in" id="heroSubtitle" style="--d:0.65s">
+            Автоматизация учебных процессов, бесшовная интеграция с госсервисами и разработка гибких ИТ-архитектур.
+          </p>
+          <div class="hero__cta fx-hero-in" style="--d:0.8s">
+            <a href="#" class="btn btn--primary" id="heroTelegram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+              Обсудить проект в Telegram
+            </a>
+            <a href="#contactForm" class="btn btn--outline">Оставить заявку на аудит</a>
+          </div>
+          <p class="hero__note fx-hero-in" id="heroNote" style="--d:0.95s">Отвечаю в течение часа. Разбор вашей задачи — бесплатно.</p>
+          <div class="hero__marquee fx-hero-in" style="--d:1.1s">
+            <div class="marquee">
+              <div class="marquee__track" id="marqueeTrack"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual fx-hero-in" style="--d:0.5s" id="heroVisual">
+          <div class="bp-diagram" aria-label="Схема цифровизации бизнес-процесса на платформе 1С">
+            <svg class="bp-diagram__svg" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="bpCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1e3468"/>
+                  <stop offset="100%" stop-color="#152a52"/>
+                </linearGradient>
+                <linearGradient id="bpFlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
+                  <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="#e31e24" stop-opacity="0.8"/>
+                </linearGradient>
+                <filter id="bpGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="2" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+
+              <!-- Орбита -->
+              <circle cx="140" cy="140" r="118" class="bp-orbit bp-orbit--outer"/>
+              <circle cx="140" cy="140" r="96" class="bp-orbit bp-orbit--inner"/>
+
+              <!-- Потоки данных между узлами -->
+              <path d="M140 52 L140 98" class="bp-flow"/>
+              <path d="M196 76 Q220 110 210 140" class="bp-flow bp-flow--delay1"/>
+              <path d="M210 168 Q200 210 168 218" class="bp-flow bp-flow--delay2"/>
+              <path d="M112 218 Q70 210 62 168" class="bp-flow bp-flow--delay3"/>
+              <path d="M62 112 Q70 70 112 62" class="bp-flow bp-flow--delay4"/>
+              <path d="M168 62 Q196 70 196 96" class="bp-flow bp-flow--delay5"/>
+
+              <!-- Дуговые связи к центру -->
+              <path d="M140 98 L140 118" class="bp-flow bp-flow--to-core"/>
+              <path d="M196 96 Q168 108 155 118" class="bp-flow bp-flow--to-core bp-flow--delay2"/>
+              <path d="M168 218 Q155 198 148 162" class="bp-flow bp-flow--to-core bp-flow--delay3"/>
+              <path d="M112 218 Q125 198 132 162" class="bp-flow bp-flow--to-core bp-flow--delay4"/>
+              <path d="M62 168 Q90 155 118 148" class="bp-flow bp-flow--to-core bp-flow--delay1"/>
+              <path d="M62 112 Q90 125 118 132" class="bp-flow bp-flow--to-core bp-flow--delay5"/>
+
+              <!-- Узел: Ввод данных -->
+              <g class="bp-node" transform="translate(140, 40)">
+                <rect x="-22" y="-14" width="44" height="28" rx="8" class="bp-node__box"/>
+                <path d="M-8 -2h16M-8 4h10" class="bp-node__icon" stroke-width="1.5"/>
+                <text y="26" class="bp-node__label">Ввод</text>
+              </g>
+
+              <!-- Узел: Обмен данными -->
+              <g class="bp-node bp-node--delay1" transform="translate(208, 86)">
+                <rect x="-26" y="-14" width="52" height="28" rx="8" class="bp-node__box"/>
+                <path d="M-8 0h6M8 0h-6M-2-4l-4 4 4 4M2 4l4-4-4-4" class="bp-node__icon" stroke-width="1.3"/>
+                <text y="26" class="bp-node__label">Обмен</text>
+              </g>
+
+              <!-- Узел: PostgreSQL -->
+              <g class="bp-node bp-node--delay2" transform="translate(218, 168)">
+                <rect x="-22" y="-14" width="44" height="28" rx="8" class="bp-node__box"/>
+                <ellipse cx="0" cy="-4" rx="10" ry="4" class="bp-node__icon" stroke-width="1.2"/>
+                <path d="M-10 -4v10c0 2.2 4.5 4 10 4s10-1.8 10-4v-10" class="bp-node__icon" stroke-width="1.2"/>
+                <text y="26" class="bp-node__label">БД</text>
+              </g>
+
+              <!-- Узел: Автоматизация -->
+              <g class="bp-node bp-node--delay3" transform="translate(140, 220)">
+                <rect x="-28" y="-14" width="56" height="28" rx="8" class="bp-node__box"/>
+                <circle cx="0" cy="0" r="7" class="bp-node__icon" stroke-width="1.2"/>
+                <path d="M0-4v2M0 2v2M-3.5-2.5l1.4 1.4M3.5 2.5l-1.4-1.4M3.5-2.5l-1.4 1.4M-3.5 2.5l1.4-1.4" class="bp-node__icon" stroke-width="1.1"/>
+                <text y="26" class="bp-node__label">Процесс</text>
+              </g>
+
+              <!-- Узел: Веб-портал -->
+              <g class="bp-node bp-node--delay4" transform="translate(62, 168)">
+                <rect x="-22" y="-14" width="44" height="28" rx="8" class="bp-node__box"/>
+                <rect x="-10" y="-6" width="20" height="14" rx="2" class="bp-node__icon" stroke-width="1.2"/>
+                <path d="M-6 14h12" class="bp-node__icon" stroke-width="1.2"/>
+                <text y="26" class="bp-node__label">Портал</text>
+              </g>
+
+              <!-- Узел: Госуслуги -->
+              <g class="bp-node bp-node--delay5" transform="translate(58, 86)">
+                <rect x="-30" y="-14" width="60" height="28" rx="8" class="bp-node__box"/>
+                <path d="M0 -6 L8 4 H-8 Z" class="bp-node__icon" stroke-width="1.2"/>
+                <text y="26" class="bp-node__label bp-node__label--wide">Госуслуги</text>
+              </g>
+
+              <!-- Ядро 1С -->
+              <g class="bp-core" transform="translate(140, 140)">
+                <circle r="42" class="bp-core__ring"/>
+                <circle r="36" fill="url(#bpCoreGrad)" class="bp-core__bg"/>
+                <rect x="-18" y="-10" width="36" height="20" rx="5" class="bp-core__badge"/>
+                <text y="4" class="bp-core__text">1С</text>
+                <text y="22" class="bp-core__sub">Платформа</text>
+              </g>
+
+              <!-- Бегущие точки по орбите -->
+              <circle cx="140" cy="22" r="4" class="bp-pulse bp-pulse--red"/>
+              <circle cx="252" cy="140" r="3" class="bp-pulse bp-pulse--blue bp-pulse--delay1"/>
+              <circle cx="140" cy="248" r="3" class="bp-pulse bp-pulse--blue bp-pulse--delay2"/>
+              <circle cx="28" cy="140" r="3" class="bp-pulse bp-pulse--blue bp-pulse--delay3"/>
+            </svg>
+          </div>
+          <p class="bp-diagram__caption" id="diagramCaption">Цифровизация · Автоматизация · Интеграция</p>
+          <div class="hero__stats-mini" id="heroStats"></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз">
+        <span>Вниз</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" data-section="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" id="aboutTag">// 01 — Обо мне</span>
+          <h2 class="section__title" id="aboutTitle">Архитектура, а не просто настройка</h2>
+        </div>
+        <div class="about__grid">
+          <p class="about__text" id="aboutText"></p>
+          <p class="about__text about__text--accent" id="aboutAccent"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-bar">
+      <div class="container stats-bar__inner" id="statsBarInner"></div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--alt" id="services" data-section="services">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__tag" id="servicesTag">// 02 — Компетенции</span>
+          <h2 class="section__title" id="servicesTitle">Профессиональные услуги</h2>
+        </div>
+        <div class="services__grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Case Study -->
+    <section class="section" id="case" data-section="case">
+      <div class="container" id="casesContainer"></div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section section--alt" id="stack" data-section="stack">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__tag" id="stackTag">// 04 — Технологии</span>
+          <h2 class="section__title" id="stackTitle">Стек и инструменты</h2>
+        </div>
+
+        <div class="stack__groups" id="stackGroups"></div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="pricing-card reveal">
+          <div class="pricing-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="pricing-card__content">
+            <h3 class="pricing-card__title" id="pricingTitle">Условия сотрудничества</h3>
+            <p class="pricing-card__text" id="pricingLine1"></p>
+            <p class="pricing-card__text" id="pricingLine2"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact" data-section="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <span class="section__tag" id="contactTag">// 05 — Связаться</span>
+            <h2 class="section__title" id="contactTitle">Готов обсудить ваш проект</h2>
+            <p class="contact__desc" id="contactDesc"></p>
+
+            <div class="contact__links">
+              <a href="#" class="contact__link" id="contactTelegram" target="_blank" rel="noopener">
+                <div class="contact__link-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                </div>
+                <div>
+                  <span class="contact__link-label">Telegram</span>
+                  <span class="contact__link-value" id="contactTelegramLabel">@Твой_Телеграм_Ник</span>
+                </div>
+              </a>
+              <a href="mailto:" class="contact__link" id="contactEmail">
+                <div class="contact__link-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <span class="contact__link-label">Email</span>
+                  <span class="contact__link-value" id="contactEmailLabel"></span>
+                </div>
+              </a>
+              <a href="tel:" class="contact__link" id="contactPhone">
+                <div class="contact__link-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact__link-label">Телефон</span>
+                  <span class="contact__link-value" id="contactPhoneLabel"></span>
+                </div>
+              </a>
+              <a href="#" class="contact__link contact__link--portfolio" id="contactPortfolio" target="_blank" rel="noopener">
+                <div class="contact__link-icon contact__link-icon--1c">
+                  <span class="badge-1c badge-1c--sm">1С</span>
+                </div>
+                <div>
+                  <span class="contact__link-label">Портфолио</span>
+                  <span class="contact__link-value" id="contactPortfolioLabel"></span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm">
+            <h3 class="contact__form-title">Заявка на аудит</h3>
+            <div class="form-group">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email или Telegram</label>
+              <input type="text" id="email" name="contact" placeholder="@username или email" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Опишите задачу</label>
+              <textarea id="message" name="message" rows="4" placeholder="Кратко опишите ваш проект или проблему..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку в Telegram</button>
+            <p class="contact__form-note">Нужен только ваш Telegram-ник в настройках сайта — сервер не требуется</p>
+            <div class="form-success" id="formSuccess">
+              Telegram открыт. Если окно не появилось — напишите напрямую в Telegram.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__col footer__col--brand">
+          <a href="#" class="footer__logo">
+            <span class="logo__monogram">КА</span>
+            <span class="footer__logo-text">
+              <span class="footer__logo-name">Карен Абасов</span>
+              <span class="footer__logo-role">Архитектор решений 1С</span>
+            </span>
+          </a>
+          <p class="footer__desc" id="footerDesc"></p>
+          <div class="footer__badge-row">
+            <span class="badge-1c">1С</span>
+            <span class="footer__badge-label" id="footerBadgeLabel"></span>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#case">Кейс ДГУ</a></li>
+            <li><a href="#stack">Стек</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Контакты</h4>
+          <ul class="footer__contacts">
+            <li>
+              <a href="#" id="footerTelegram" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                <span id="footerTelegramLabel">@Art_Net_05</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:" id="footerEmail">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span id="footerEmailLabel">email</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:" id="footerPhone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span id="footerPhoneLabel">телефон</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" id="footerPortfolio" target="_blank" rel="noopener">
+                <span class="badge-1c badge-1c--sm">1С</span>
+                Портфолио
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--cta">
+          <h4 class="footer__heading" id="footerCtaTitle">Сотрудничество</h4>
+          <p class="footer__cta-text" id="footerCtaText"></p>
+          <a href="#contact" class="btn btn--primary btn--sm">Обсудить проект</a>
+        </div>
+      </div>
+
+      <div class="footer__stack" id="footerStack"></div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy" id="footerCopyright"></p>
+        <a href="admin.html" class="footer__admin-link">Админка</a>
+        <button class="footer__top-btn" id="backToTop" aria-label="Наверх">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          Наверх
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/content-default.js"></script>
+  <script src="js/content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
